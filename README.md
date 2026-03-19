@@ -1,0 +1,2 @@
+# Botjs
+Bot untuk server
